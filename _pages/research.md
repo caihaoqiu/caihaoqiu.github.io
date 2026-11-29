@@ -167,13 +167,17 @@ We modified the curvature-driven grain growth with a defect-dynamics-based frame
 <div class="fig-carousel">
   <div class="fig-track">
     <div class="fig-slide">
-      <img src="/images/research/polycrystal_1.jpg" alt="Polycrystal figure 1" />
-      <div class="fig-caption">Fig. 1: Description of first polycrystal figure</div>
+      <img src="/images/research/bifurcation.svg" alt="Polycrystal figure 1" />
+      <div class="fig-caption">Fig. 1: Coupled plastic deformation bifurcation and microstructure evolution governed by interface property: A typical case of interface-mediated plasticity.</div>
     </div>
     <div class="fig-slide">
-      <img src="/images/research/polycrystal_2.jpg" alt="Polycrystal figure 2" />
-      <div class="fig-caption">Fig. 2: Description of second polycrystal figure</div>
+      <img src="/images/research/interface_multi.svg" alt="Polycrystal figure 2" />
+      <div class="fig-caption">Fig. 2: The effect of hybrid reinforcement on the plastic deformation near multiphase interface: Combination of micro- and nano-sized reinforcements promotes the strength-ductility synergy.</div>
     </div>
+      <div class="fig-slide">
+    <img src="/images/research/exp.jpg" alt="Polycrystal figure 3" />
+    <div class="fig-caption">Fig. 3: Strength-plasticity matching relationship of SiCp/Al composites can be improved by the presence of CNTs at the interface micro-zones: validation by both experiments and atomistic simulations.</div>
+  </div>
   </div>
   <button type="button" class="fig-btn fig-prev" onclick="moveFigSlide(this, -1)" aria-label="Previous">&#10094;</button>
   <button type="button" class="fig-btn fig-next" onclick="moveFigSlide(this, 1)" aria-label="Next">&#10095;</button>
