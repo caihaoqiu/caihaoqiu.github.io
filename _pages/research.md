@@ -187,9 +187,16 @@ We modified the curvature-driven grain growth with a defect-dynamics-based frame
 Plastic deformation near interfaces is central to the mechanical response and microstructure evolution of many material systems. 
 Such interface-mediated plasticity arises in bulk polycrystalline materials, heterogeneous materials, tribological contacts, and surface deformation processes. 
 In some contexts, it governs the ability of materials to sustain deformation without failure; in others, it is deliberately exploited to generate defect structures, recrystallization, and tailored microstructures with enhanced properties. 
-Understanding how interfaces control plastic flow is therefore a fundamental problem in materials science.
+Understanding how interfaces control plastic flow and how plastic flow is coupled with microstructure evolution is therefore a fundamental problem in materials science.
 
-We explored
+In two-phase systems, we demonstrate that plastic deformation bifurcation is observed with multiple available deformation paths, which is governed by interface property.
+Uniform plasticity in the bulk grain will become localized either at interface accompanied by interface sliding or **in the vicinity of the interface coupled with dynamic recrystallization**.
+**This effect of interface property on the plastic deformation bifurcation and microstructure evolution is controlled by the dislocation-interface reaction** (i.e., dislocation reflection vs. absorption).
+We bridge the microscopic and macroscopic interface-mediated plasticity.
+
+**We also demonstrate strength-ductility synergy can be achieved by introducing additional phases in the interface region**, e.g., adding carbon nanotubes in the SiC/Al interface microzone.
+We demonstrated plastic strain distributes more uniformly in the multiple interface microzone, promoting larger tensile ductility. 
+At the same time, the additional reinforcement will further increase the mechanical strength.
 
 
 **References**
