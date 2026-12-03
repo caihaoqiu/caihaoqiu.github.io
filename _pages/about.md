@@ -69,11 +69,10 @@ A central focus of my research is bridging continuum-scale microstructure evolut
 
 
 ### Research Interests <span style="font-size: 0.72em; font-weight: normal; margin-left: 0.5em;">(<a href="/research/">More details &rarr;</a>)</span>
-* Microstructure evolution in crystalline materials
-* Materials behavior under far-from-equilibrium conditions
 * Heterostructured materials and nature-inspired structures
 * Physics-informed AI framework for microstructure design
-
+* Microstructure evolution in crystalline materials
+* Materials behavior under far-from-equilibrium conditions
 
 
 
