@@ -161,6 +161,40 @@ We modified the curvature-driven grain growth with a defect-dynamics-based frame
 5. **C. Qiu**, M. Salvalaglio, D. J. Srolovitz, and J. Han. “Interface faceting–defaceting mediated by disconnections.” *Acta Materialia*, 251 (2023) 118880.
 
 
+
+
+### Materials Behavior under Far-from-Equilibrium Conditions
+
+<div class="fig-carousel">
+  <div class="fig-track">
+    <div class="fig-slide">
+      <img src="/images/research/oscillation.svg" alt="Far-from-equilibrium figure 1" />
+      <div class="fig-caption">Fig. 1: Grain boundaries are Brownian ratchets that can perform directional motion under oscillatory driving and alter grain growth behavior.</div>
+    </div>
+  </div>
+  <button type="button" class="fig-btn fig-prev" onclick="moveFigSlide(this, -1)" aria-label="Previous">&#10094;</button>
+  <button type="button" class="fig-btn fig-next" onclick="moveFigSlide(this, 1)" aria-label="Next">&#10095;</button>
+  <div class="fig-dots"></div>
+</div>
+
+Most natural and engineering systems are far from thermodynamic equilibrium.
+Classical description of dynamic systems is assumed near equilibrium, typically described by free energy minimization towards thermodynamic equilibrium and Onsager linear force-flux relation. 
+On the contrary, far-from-equilibrium (FFE) systems are continuously driven and exchanging energy and mass with their environments towards a non-equilibrium steady state instead of thermodynamic equilibrium. 
+The nonlinear force-flux relation and history-dependent dissipation can lead to the emergence of self-organized phases with broken global symmetry/uniformity and high free energy. 
+Therefore, controllable FFE processing can be promisingly used to produce phases that are inaccessible by classical nearequilibrium dynamics.
+In materials science, FFE processing techniques (e.g., as additive manufacturing, rapid solidification, severe plastic deformation, and oscillatory external fields) enable the modulation and exploration of nonequilibrium microstructures that cannot be achieved under widely applied near-equilibrium materials processing. 
+
+A typical example is the application of various oscillatory fields (e.g., mechanical, thermal, ...), as observed in experiments, promotes abnormal grain growth (AGG) and generates heterogeneous microstructures or single crystals.
+**Our recent work demonstrates that GBs are natural Brownian ratchet and exhibit directional drifting motion under oscillatory driving.** 
+We demonstrate that most GBs behave as Brownian ratchets, exhibiting unidirectional motion under oscillatory driving or cyclic thermal annealing. 
+Our observations build on molecular dynamics and phase-field crystal simulations for a wide range of GB types and driving forces in both bicrystal and polycrystalline microstructures and we corroborate these simulation results through in situ experimental observations. 
+
+
+**References**
+1. **C. Qiu**, M. Punke, Y. Tian, Y. Han, S. Wang, Y. Su, M. Salvalaglio, X. Pan, D. J. Srolovitz, and J. Han. “Grain boundaries are Brownian ratchets.” *Science*, 385 (2024) 980–985.
+
+
+
 ### Interface-Mediated Plasticity and Recrystallization
 
 
@@ -205,37 +239,6 @@ At the same time, the additional reinforcement will further increase the mechani
 3. X. Wang, Y. Su, **C. Qiu**, C. Zhu, X. Wang, H. Cao, D.Zhang, Q. Ouyang. “Mechanical behavior and interfacial micro-zones of SiCp (CNT) hybrid reinforced aluminum matrix composites.” *Materials Characterization*, 189 (2023) 111982.
 4. **C. Qiu**, Y. Su, B. Chen, J. Yang, Z. Li, Q. Ouyang, Q. Guo, D. Xiong, D. Zhang, “First-principles investigation of interfacial stability, mechanical behavior and failure mechanism of β-SiC(1 1 1)/Al(1 1 1) interfaces.” *Computational Materials Science*, 175 (2020) 109608. 
 
-
-
-### Materials Behavior under Far-from-Equilibrium Conditions
-
-<div class="fig-carousel">
-  <div class="fig-track">
-    <div class="fig-slide">
-      <img src="/images/research/oscillation.svg" alt="Far-from-equilibrium figure 1" />
-      <div class="fig-caption">Fig. 1: Grain boundaries are Brownian ratchets that can perform directional motion under oscillatory driving and alter grain growth behavior.</div>
-    </div>
-  </div>
-  <button type="button" class="fig-btn fig-prev" onclick="moveFigSlide(this, -1)" aria-label="Previous">&#10094;</button>
-  <button type="button" class="fig-btn fig-next" onclick="moveFigSlide(this, 1)" aria-label="Next">&#10095;</button>
-  <div class="fig-dots"></div>
-</div>
-
-Most natural and engineering systems are far from thermodynamic equilibrium.
-Classical description of dynamic systems is assumed near equilibrium, typically described by free energy minimization towards thermodynamic equilibrium and Onsager linear force-flux relation. 
-On the contrary, far-from-equilibrium (FFE) systems are continuously driven and exchanging energy and mass with their environments towards a non-equilibrium steady state instead of thermodynamic equilibrium. 
-The nonlinear force-flux relation and history-dependent dissipation can lead to the emergence of self-organized phases with broken global symmetry/uniformity and high free energy. 
-Therefore, controllable FFE processing can be promisingly used to produce phases that are inaccessible by classical nearequilibrium dynamics.
-In materials science, FFE processing techniques (e.g., as additive manufacturing, rapid solidification, severe plastic deformation, and oscillatory external fields) enable the modulation and exploration of nonequilibrium microstructures that cannot be achieved under widely applied near-equilibrium materials processing. 
-
-A typical example is the application of various oscillatory fields (e.g., mechanical, thermal, ...), as observed in experiments, promotes abnormal grain growth (AGG) and generates heterogeneous microstructures or single crystals.
-**Our recent work demonstrates that GBs are natural Brownian ratchet and exhibit directional drifting motion under oscillatory driving.** 
-We demonstrate that most GBs behave as Brownian ratchets, exhibiting unidirectional motion under oscillatory driving or cyclic thermal annealing. 
-Our observations build on molecular dynamics and phase-field crystal simulations for a wide range of GB types and driving forces in both bicrystal and polycrystalline microstructures and we corroborate these simulation results through in situ experimental observations. 
-
-
-**References**
-1. **C. Qiu**, M. Punke, Y. Tian, Y. Han, S. Wang, Y. Su, M. Salvalaglio, X. Pan, D. J. Srolovitz, and J. Han. “Grain boundaries are Brownian ratchets.” *Science*, 385 (2024) 980–985.
 
 
 
