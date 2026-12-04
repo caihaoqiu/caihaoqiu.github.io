@@ -160,9 +160,10 @@ We modified the curvature-driven grain growth with a defect-dynamics-based frame
 4. Y. Tian, X. Gong, M. Xu, **C. Qiu**, Y. Han, Y. Bi, L. V. Estrada, E. Boltynjuk, H. Hahn, J. Han, D. J. Srolovitz, and X. Pan. “Grain rotation mechanisms in nanocrystalline materials: Multiscale observations in Pt thin films.” *Science*, 386 (2024) 49–54.
 5. **C. Qiu**, M. Salvalaglio, D. J. Srolovitz, and J. Han. “Interface faceting–defaceting mediated by disconnections.” *Acta Materialia*, 251 (2023) 118880.
 
-&NewLine;
-&NewLine;
-&NewLine;
+<br />
+<br />
+<br />
+
 
 ### Materials Behavior under Far-from-Equilibrium Conditions
 
