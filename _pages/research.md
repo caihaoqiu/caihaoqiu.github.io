@@ -162,7 +162,7 @@ We modified the curvature-driven grain growth with a defect-dynamics-based frame
 
 <br />
 <br />
-<br />
+
 
 
 ### Materials Behavior under Far-from-Equilibrium Conditions
@@ -196,6 +196,8 @@ Our observations build on molecular dynamics and phase-field crystal simulations
 1. **C. Qiu**, M. Punke, Y. Tian, Y. Han, S. Wang, Y. Su, M. Salvalaglio, X. Pan, D. J. Srolovitz, and J. Han. “Grain boundaries are Brownian ratchets.” *Science*, 385 (2024) 980–985.
 
 
+<br />
+<br />
 
 ### Interface-Mediated Plasticity and Recrystallization
 
@@ -242,6 +244,8 @@ At the same time, the additional reinforcement will further increase the mechani
 4. **C. Qiu**, Y. Su, B. Chen, J. Yang, Z. Li, Q. Ouyang, Q. Guo, D. Xiong, D. Zhang, “First-principles investigation of interfacial stability, mechanical behavior and failure mechanism of β-SiC(1 1 1)/Al(1 1 1) interfaces.” *Computational Materials Science*, 175 (2020) 109608. 
 
 
+<br />
+<br />
 
 
 ### Bio-inspired Architected and Heterostructured Materials
@@ -267,6 +271,8 @@ Designing heterogeneous microstructures in polycrystalline and composite materia
 2. **C. Qiu**, Y. Su, J. Yang, B. Chen, Q. Ouyang, and D. Zhang. “Structural modelling and mechanical behaviors of graphene/carbon nanotubes reinforced metal matrix composites via atomic-scale simulations: A review.” *Composites Part C: Open Access*, 4 (2021) 100120.
 
 
+<br />
+<br />
 
 
 ### Physics-informed AI-assisted Materials Design
