@@ -248,7 +248,7 @@ At the same time, the additional reinforcement will further increase the mechani
 <div class="fig-carousel">
   <div class="fig-track">
     <div class="fig-slide">
-      <img src="/images/research/nacre.svg" alt="nature_inspired figure 1" />
+      <img src="/images/research/nacre.jpg" alt="nature_inspired figure 1" />
       <div class="fig-caption">Fig. 1: Nacre-inspired nanolaminated graphene reinforced metal matrix composites and their mechanical deformation mechanism.</div>
     </div>
   </div>
