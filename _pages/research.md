@@ -244,15 +244,12 @@ At the same time, the additional reinforcement will further increase the mechani
 
 ### Bio-inspired Architected and Heterostructured Materials
 
+
 <div class="fig-carousel">
   <div class="fig-track">
     <div class="fig-slide">
-      <img src="/images/research/bio_1.jpg" alt="Bio-inspired figure 1" />
-      <div class="fig-caption">Fig. 1: Description of first bio-inspired figure</div>
-    </div>
-    <div class="fig-slide">
-      <img src="/images/research/bio_2.jpg" alt="Bio-inspired figure 2" />
-      <div class="fig-caption">Fig. 2: Description of second bio-inspired figure</div>
+      <img src="/images/research/nacre.svg" alt="nature_inspired figure 1" />
+      <div class="fig-caption">Fig. 1: Nacre-inspired nanolaminated graphene reinforced metal matrix composites and their mechanical deformation mechanism.</div>
     </div>
   </div>
   <button type="button" class="fig-btn fig-prev" onclick="moveFigSlide(this, -1)" aria-label="Previous">&#10094;</button>
