@@ -88,6 +88,7 @@ A central focus of my research is bridging continuum-scale microstructure evolut
 
 
 ### Selected News <span style="font-size: 0.72em; font-weight: normal; margin-left: 0.5em;">(<a href="/news/">All news &rarr;</a>)</span>
+* **[Dec 2026]** Selected as an **ETH Fellow** through the prestigious ETH Postdoctoral Fellowship, a highly competitive two-year program (approximately 25 fellows selected annually, with a 15–20% success rate), to join ETH Zurich in February 2027 and work with Prof. **Malik Wagih**.
 * **[Nov 2026]** Presented an invited talk on interface-mediated plasticity at *[MMM12 conference](https://www.mmm12.org/)* in Jeju, South Korea.
 * **[Jun 2026]** Our paper "[Shear-coupled grain growth statistics](https://doi.org/10.1016/j.actamat.2026.122494)" was published in *Acta
 Materialia*.
