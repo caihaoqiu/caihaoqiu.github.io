@@ -59,7 +59,7 @@ redirect_from:
 
 
 
-I am currently a Postdoctoral Fellow in the Department of Mechanical Engineering at The University of Hong Kong (HKU), working with [Prof. David J. Srolovitz](https://mse.hku.hk/people/dsrolovitz/). 
+I am currently a Postdoctoral Fellow in the Department of Materials and Energy at The University of Hong Kong (HKU), working with [Prof. David J. Srolovitz](https://mse.hku.hk/people/dsrolovitz/). 
 Prior to joining HKU, I received my Ph.D. degree in Materials Science and Engineering from City University of Hong Kong (CityUHK) in 2025, under the supervision of [Prof. Jian Han](https://scholars.cityu.edu.hk/en/persons/jianhan/) and [Prof. David J. Srolovitz](https://mse.hku.hk/people/dsrolovitz/).
 My B.S. degree in Materials Science and Engineering was awarded by Shanghai Jiao Tong University (SJTU) in 2021. 
 
@@ -69,9 +69,9 @@ A central focus of my research is bridging continuum-scale microstructure evolut
 
 
 ### Research Interests <span style="font-size: 0.72em; font-weight: normal; margin-left: 0.5em;">(<a href="/research/">More details &rarr;</a>)</span>
+* Theory of microstructure evolution in crystalline materials
 * Heterostructured materials and nature-inspired structures
 * Physics-informed AI framework for microstructure design
-* Theory of microstructure evolution in crystalline materials
 * Materials behavior under far-from-equilibrium conditions
 
 
