@@ -79,7 +79,7 @@ redirect_from:
 <div class="compact-cv" markdown="1">
 
 ### Academic Appointments
-* 02/2027-: Postdoctoral fellow, Department of Materials, ETH Zurich
+* 02/2027-: *ETH Fellow* and Postdoctoral Researcher, Department of Materials, ETH Zurich
 * 12/2026-01/2027: Postdoctoral fellow, Department of Materials and Energy, The University of Hong Kong
 * 12/2025-11/2026: Postdoctoral fellow, Department of Mechanical Engineering, The University of Hong Kong
 
