@@ -25,8 +25,8 @@ author:
   # Biographic information
   avatar           : "Photo.jpg"
   name             : *name 
-  pronouns         : "he/him"  
-  bio              : "<span style='display: inline-block; vertical-align: top;'>Postdoctoral Fellow<br>Materials Theory and Microstructure Evolution</span>"
+  pronouns         : "Postdoctoral Fellow"  
+  bio              : "Materials Theory and Microstructure Evolution"
   location         : "Hong Kong"
   employer         : "<span style='display: inline-block; vertical-align: top;'>Department of Materials and Energy,<br>The University of Hong Kong</span>"
   uri              : # URL
