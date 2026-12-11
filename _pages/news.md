@@ -27,7 +27,7 @@ author_profile: false
 </style>
 
 ## 2026
-* **[10 Dec]** Selected as an **ETH Fellow** through the prestigious ETH Postdoctoral Fellowship, a highly competitive two-year program (approximately 25 fellows selected annually, with a 15–20% success rate), to join ETH Zurich in February 2027 and work with Prof. Malik Wagih.
+* **[10 Dec]** Selected as an **ETH Fellow** through the prestigious ETH Postdoctoral Fellowship, a highly competitive two-year program (approximately 25 fellows selected annually, with a ~15% success rate), to join ETH Zurich in February 2027 and work with Prof. Malik Wagih.
 * **[07 Dec]** Transferred to the Department of Materials and Energy at The University of Hong Kong as a Postdoctoral Fellow.
 * **[10 Nov]** Presented an invited talk on interface-mediated plasticity at *[MMM12 conference](https://www.mmm12.org/)* in Jeju, South Korea.
 * **[07 Jul]** Our paper "[Shear-coupled grain growth statistics](https://doi.org/10.1016/j.actamat.2026.122494)" was published in *Acta
