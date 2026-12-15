@@ -111,7 +111,7 @@ redirect_from:
 
 
 ### Prizes and Awards
-* ETH Postdoctoral Fellowship (ETH Fellow with ~15% acceptance rate), ETH Zurich, 2027
+* ETH Postdoctoral Fellowship (～25 fellows selected annually with full salary plus a research budget of CHF 242,200 for two years), ETH Zurich, 2027
 * Outstanding Research/PhD Thesis Award, City University of Hong Kong, 2025
 * Research Tuition Scholarship, City University of Hong Kong, 2024
 * Graduation with Honor: Graduate Excellence Award of Shanghai, Government of Shanghai, 2021
