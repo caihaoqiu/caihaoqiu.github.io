@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caihaoqiu.github.io/sitemap.xml
